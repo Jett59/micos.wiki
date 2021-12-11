@@ -33,4 +33,8 @@ Imagine process A wants to tell process B to update a status indicator. Process 
 The solution to this problem is to have process B return immediately, and signal another of its threads to update the progress indicator. This is still not a very efficient use of resources.
 
 ## Message passing in Micos
-In Micos, messages are fixed length and asynchronous. This allows for fast communication of small pieces of data, without unnecessary memory allocations.
+In Micos, messages are fixed length (16 bytes) and asynchronous. This allows for fast communication of small pieces of data, without unnecessary memory allocations.
+
+A Micos message consists of a header and a payload.
+The header consists of a to and a from thread id (16 bits each), and a 32 bit opcode. The payload consists of 8 bytes of more-or-less anything you like. 
+See [message.h](https://github.com/Jett59/micos/tree/master/kernel/include/message.h).
