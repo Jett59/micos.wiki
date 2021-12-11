@@ -23,4 +23,4 @@ movq $0, %rdx /*Payload*/
 syscall /*Initiate system call*/
 ```
 ## System calls in Micos
-For a list of Micos system calls and an overview of the Micos system call calling conventions, please consult the system call cheat sheet (coming soon).
+For a list of Micos system calls and an overview of the Micos system call calling conventions, please consult the [system call cheat sheet](https://github.com/Jett59/micos/wiki/System-call-cheat-sheet).
