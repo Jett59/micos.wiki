@@ -20,7 +20,7 @@ These are the Micos system call calling conventions for all supported architectu
 </tr>
 <tr>
 <td>0</td>
-<td>MESSAGE_POST</td>
+<td><a href="Micos-message-passing#message_post">MESSAGE_POST</a></td>
 <td>Delivery status (message_delivery_status)</td>
 <td>Message header (message_header_t)</td>
 <td>Message payload (message_payload_t)</td>
@@ -30,7 +30,7 @@ These are the Micos system call calling conventions for all supported architectu
 </tr>
 <tr>
 <td>1</td>
-<td>MESSAGE_PENDING</td>
+<td><a href="Micos-message-passing#message_pending">MESSAGE_PENDING</a></td>
 <td>Pending messages (u16_t)</td>
 <td>-</td>
 <td>-</td>
@@ -40,7 +40,7 @@ These are the Micos system call calling conventions for all supported architectu
 </tr>
 <tr>
 <td>2</td>
-<td>MESSAGE_GET</td>
+<td><a href="Micos-message-passing#message_get">MESSAGE_GET</a></td>
 <td>-</td>
 <td>Message (message_t*)</td>
 <td>-</td>
